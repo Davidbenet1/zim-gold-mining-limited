@@ -123,7 +123,7 @@
             left: 0;
             right: 0;
             bottom: 0;
-            background: url('Innovation-in-mining.jpg') center center/cover no-repeat;
+            background: url('images/Innovation-in-mining.jpg') center center/cover no-repeat;
             z-index: -1;
             animation: float 6s ease-in-out infinite;
         }
